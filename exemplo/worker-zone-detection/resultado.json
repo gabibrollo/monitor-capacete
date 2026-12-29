@@ -1,0 +1,168 @@
+{
+  "info": {
+    "nome": "worker-zone-detection.mp4",
+    "fps": 59.94005994005994,
+    "dt": 0.10010000000000001,
+    "largura": 1920,
+    "altura": 1080,
+    "duracao": 75.8758
+  },
+  "indicadores": {
+    "com": 6,
+    "sem": 0,
+    "verificar": 0,
+    "adesao": 1.0,
+    "maximo_simultaneo": 2,
+    "momentos_sem": []
+  },
+  "zonas": [
+    {
+      "nome": "Lado esquerdo",
+      "x1": 0,
+      "y1": 0,
+      "x2": 50,
+      "y2": 100
+    },
+    {
+      "nome": "Lado direito",
+      "x1": 50,
+      "y1": 0,
+      "x2": 100,
+      "y2": 100
+    }
+  ],
+  "por_zona": [
+    {
+      "zona": "Lado esquerdo",
+      "com": 6,
+      "sem": 0,
+      "verificar": 0,
+      "adesao": 1.0
+    },
+    {
+      "zona": "Lado direito",
+      "com": 6,
+      "sem": 0,
+      "verificar": 0,
+      "adesao": 1.0
+    }
+  ],
+  "diagnostico": {
+    "leitura": "Todas as 6 pessoas observadas usaram capacete em todos os registros, nas duas zonas (lado esquerdo e lado direito), sem casos de ausência nem situações para verificação. A amostra é pequena, então este resultado não permite conclusões amplas sobre o local.",
+    "acoes": [
+      {
+        "tipo": "conversa de segurança",
+        "onde": "todo o local",
+        "acao": "Manter a prática atual e reforçar, em conversas coletivas de início de turno, a importância do capacete em todas as zonas."
+      }
+    ],
+    "amostra_pequena": true
+  },
+  "avisos": [],
+  "custo": {
+    "chamadas": 19,
+    "tokens_entrada": 20875,
+    "tokens_saida": 2469,
+    "usd": 0.003322
+  },
+  "tempo_s": 67.0,
+  "teste": {
+    "provisorio": true,
+    "contagem": [
+      {
+        "item": "Pessoas",
+        "gabarito": 6,
+        "sistema": 6
+      },
+      {
+        "item": "Com capacete",
+        "gabarito": 6,
+        "sistema": 6
+      },
+      {
+        "item": "Sem capacete",
+        "gabarito": 0,
+        "sistema": 0
+      },
+      {
+        "item": "Verificar",
+        "gabarito": 0,
+        "sistema": 0
+      }
+    ],
+    "sem_total": 0,
+    "sem_dito_com": 0,
+    "sem_verificar": 0,
+    "sem_nao_encontrado": 0,
+    "alarmes_falsos": 0,
+    "bone_total": 0,
+    "bone_erros": 0,
+    "contadas_a_mais": 0
+  },
+  "quadros": [
+    {
+      "t": 3.1,
+      "principal": false
+    },
+    {
+      "t": 7.0,
+      "principal": false
+    },
+    {
+      "t": 14.0,
+      "principal": false
+    },
+    {
+      "t": 17.9,
+      "principal": false
+    },
+    {
+      "t": 21.8,
+      "principal": false
+    },
+    {
+      "t": 25.7,
+      "principal": false
+    },
+    {
+      "t": 29.6,
+      "principal": false
+    },
+    {
+      "t": 36.8,
+      "principal": false
+    },
+    {
+      "t": 40.1,
+      "principal": true
+    },
+    {
+      "t": 40.7,
+      "principal": false
+    },
+    {
+      "t": 48.6,
+      "principal": false
+    },
+    {
+      "t": 52.6,
+      "principal": false
+    },
+    {
+      "t": 59.0,
+      "principal": false
+    },
+    {
+      "t": 62.9,
+      "principal": false
+    },
+    {
+      "t": 66.8,
+      "principal": false
+    },
+    {
+      "t": 70.7,
+      "principal": false
+    }
+  ]
+}

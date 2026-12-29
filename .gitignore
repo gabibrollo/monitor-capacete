@@ -1,0 +1,16 @@
+# Segredos
+.env
+.streamlit/secrets.toml
+
+# Ambiente
+.venv/
+__pycache__/
+*.pt
+.claude/
+
+# Dados brutos e saídas locais
+videos/
+evidencias/
+gabarito.csv
+zonas.json
+congelado*.sha256

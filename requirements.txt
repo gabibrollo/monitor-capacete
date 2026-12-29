@@ -1,0 +1,9 @@
+# PyTorch só para CPU: bem menor, cabe na nuvem gratuita
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.69.0
+anthropic==2.25.0
+python-dotenv==1.2.5
+ultralytics==8.4.265
+lap==0.5.14
+opencv-python==5.1.0.95
+torch==2.16.0

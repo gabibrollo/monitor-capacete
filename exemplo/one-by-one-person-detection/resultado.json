@@ -1,0 +1,203 @@
+{
+  "info": {
+    "nome": "one-by-one-person-detection.mp4",
+    "fps": 10.0,
+    "dt": 0.1,
+    "largura": 768,
+    "altura": 432,
+    "duracao": 139.4
+  },
+  "indicadores": {
+    "com": 0,
+    "sem": 6,
+    "verificar": 0,
+    "adesao": 0.0,
+    "maximo_simultaneo": 1,
+    "momentos_sem": [
+      [
+        6.3,
+        19.7
+      ],
+      [
+        23.2,
+        44.7
+      ],
+      [
+        50.7,
+        70.0
+      ],
+      [
+        74.6,
+        86.7
+      ],
+      [
+        92.8,
+        119.8
+      ],
+      [
+        123.7,
+        135.9
+      ]
+    ]
+  },
+  "zonas": [
+    {
+      "nome": "Lado esquerdo",
+      "x1": 0,
+      "y1": 0,
+      "x2": 50,
+      "y2": 100
+    },
+    {
+      "nome": "Lado direito",
+      "x1": 50,
+      "y1": 0,
+      "x2": 100,
+      "y2": 100
+    }
+  ],
+  "por_zona": [
+    {
+      "zona": "Lado esquerdo",
+      "com": 0,
+      "sem": 1,
+      "verificar": 0,
+      "adesao": 0.0
+    },
+    {
+      "zona": "Lado direito",
+      "com": 0,
+      "sem": 6,
+      "verificar": 0,
+      "adesao": 0.0
+    }
+  ],
+  "diagnostico": {
+    "leitura": "Nenhuma das 6 pessoas observadas usou capacete (adesão 0%, sem casos a verificar). Os 6 momentos sem capacete ocorreram em 6 pessoas no total, com até 1 pessoa sem capacete ao mesmo tempo; a amostra é pequena, então o quadro deve ser lido com cautela. A maior parte dos registros está no lado direito; o lado esquerdo teve apenas 1 registro, o que não permite comparação.",
+    "acoes": [
+      {
+        "tipo": "sinalização",
+        "onde": "Lado direito",
+        "acao": "Instalar placas visíveis de uso obrigatório de capacete na entrada da zona e junto ao ponto de passagem mais usado."
+      },
+      {
+        "tipo": "conversa de segurança",
+        "onde": "todo o local",
+        "acao": "Realizar um diálogo rápido de segurança com as equipes sobre o uso do capacete em todo o trajeto do vídeo, antes do início das atividades."
+      },
+      {
+        "tipo": "controle de acesso",
+        "onde": "Lado direito",
+        "acao": "Deixar capacetes disponíveis na entrada da zona para que quem chega ao trecho possa usá-los antes de circular."
+      }
+    ],
+    "amostra_pequena": true
+  },
+  "avisos": [],
+  "custo": {
+    "chamadas": 19,
+    "tokens_entrada": 20721,
+    "tokens_saida": 2835,
+    "usd": 0.0034896
+  },
+  "tempo_s": 97.8,
+  "teste": {
+    "provisorio": true,
+    "contagem": [
+      {
+        "item": "Pessoas",
+        "gabarito": 6,
+        "sistema": 6
+      },
+      {
+        "item": "Com capacete",
+        "gabarito": 0,
+        "sistema": 0
+      },
+      {
+        "item": "Sem capacete",
+        "gabarito": 6,
+        "sistema": 6
+      },
+      {
+        "item": "Verificar",
+        "gabarito": 0,
+        "sistema": 0
+      }
+    ],
+    "sem_total": 6,
+    "sem_dito_com": 0,
+    "sem_verificar": 0,
+    "sem_nao_encontrado": 0,
+    "alarmes_falsos": 0,
+    "bone_total": 0,
+    "bone_erros": 0,
+    "contadas_a_mais": 0
+  },
+  "quadros": [
+    {
+      "t": 6.3,
+      "principal": false
+    },
+    {
+      "t": 13.3,
+      "principal": false
+    },
+    {
+      "t": 15.9,
+      "principal": true
+    },
+    {
+      "t": 23.8,
+      "principal": false
+    },
+    {
+      "t": 30.9,
+      "principal": false
+    },
+    {
+      "t": 37.9,
+      "principal": false
+    },
+    {
+      "t": 50.9,
+      "principal": false
+    },
+    {
+      "t": 58.0,
+      "principal": false
+    },
+    {
+      "t": 65.0,
+      "principal": false
+    },
+    {
+      "t": 76.6,
+      "principal": false
+    },
+    {
+      "t": 83.7,
+      "principal": false
+    },
+    {
+      "t": 96.8,
+      "principal": false
+    },
+    {
+      "t": 103.8,
+      "principal": false
+    },
+    {
+      "t": 110.9,
+      "principal": false
+    },
+    {
+      "t": 117.9,
+      "principal": false
+    },
+    {
+      "t": 128.8,
+      "principal": false
+    }
+  ]
+}
